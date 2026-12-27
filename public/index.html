@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AUREON EVENTS | Premium Event Rentals & Architectural Decor | Pune</title>
+  <meta name="description" content="Curated event rentals, architectural backdrops, cold spark special effects, and custom decoration setups for bespoke celebrations in Pune.">
+  <link rel="icon" type="image/jpeg" href="/assets/images/aureon_icon_mark.jpg">
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+
+  <!-- Top Navigation -->
+  <header class="navbar">
+    <div class="nav-brand">
+      <img src="/assets/images/aureon_icon_mark.jpg" alt="AUREON EVENTS Logo" class="brand-icon">
+      <div>
+        <span class="brand-title">AUREON</span>
+        <span class="brand-subtitle">Events • Pune Atelier</span>
+      </div>
+    </div>
+
+    <nav>
+      <ul class="nav-links">
+        <li><a href="#catalogue" class="nav-link">Catalogue</a></li>
+        <li><a href="#setups" class="nav-link">Curated Setups</a></li>
+        <li><a href="#quote-calculator" class="nav-link">Quotation</a></li>
+        <li><a href="#architecture" class="nav-link">System & App</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+    </nav>
+
+    <div class="nav-actions">
+      <a href="#quote-calculator" class="cart-indicator">
+        <span>Quote Items</span>
+        <span class="cart-badge" id="cart-count">0</span>
+      </a>
+      <a href="#quote-calculator" class="btn-primary">Book Enquiry</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="hero-content">
+        <div class="hero-tag">
+          <span class="hero-tag-dot"></span>
+          <span>Pune Atelier • Event Rentals & Production</span>
+        </div>
+        <h1 class="hero-title">
+          Bespoke Event Rentals & <em>Architectural</em> Styling
+        </h1>
+        <p class="hero-description">
+          A curated inventory of statement metal backdrops, cold spark special effects, modular stages, ambient pixel lighting, and luxury furniture. Designed for discerning event planners, couples, and production designers across Pune and Maharashtra.
+        </p>
+
+        <div class="hero-actions">
+          <a href="#catalogue" class="btn-primary">Explore Inventory</a>
+          <a href="#setups" class="btn-outline">View Setups</a>
+        </div>
+
+        <div class="hero-stats">
+          <div class="stat-item">
+            <h4>5</h4>
+            <p>Specialized Categories</p>
+          </div>
+          <div class="stat-item">
+            <h4>100%</h4>
+            <p>Safety & Operator Certified</p>
+          </div>
+          <div class="stat-item">
+            <h4>₹0</h4>
+            <p>Instant Online Quotation</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <div class="hero-image-wrapper">
+          <img src="/assets/images/img_hero_celebration.jpg" alt="AUREON EVENTS Grand Celebration" class="hero-image">
+          <div class="hero-card-overlay">
+            <div class="overlay-meta">
+              <span class="overlay-title">Grand Entry Production</span>
+              <span class="overlay-badge">Operator Led</span>
+            </div>
+            <p class="overlay-text">Cold spark indoor pyrotechnics paired with brushed gold hexagonal frameworks.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Rental Inventory Catalogue -->
+    <section class="section-container" id="catalogue">
+      <div class="section-header">
+        <span class="section-eyebrow">Rental Catalogue</span>
+        <h2 class="section-title">The Rental Collection</h2>
+        <p class="section-subtitle">
+          Browse our owned equipment, partner-supplied units, and operator-managed special effects. Every piece is meticulously maintained to showroom standards.
+        </p>
+      </div>
+
+      <!-- Categories Filter Tabs -->
+      <div class="filter-bar" id="filter-categories"></div>
+
+      <!-- Products Grid -->
+      <div class="products-grid" id="products-grid"></div>
+    </section>
+
+    <!-- Curated Decoration Setups Showcase -->
+    <section class="setups-section" id="setups">
+      <div class="section-container">
+        <div class="setup-grid">
+          <div class="setup-gallery">
+            <img src="/assets/images/img_setup_showcase.jpg" alt="Curated Minimalist Gold Setup" class="setup-main-img">
+          </div>
+
+          <div class="setup-details">
+            <span class="setup-tag">Actual Project • Signature Concept</span>
+            <h2 class="setup-title">Minimalist Ivory &amp; Gold Arch Setup</h2>
+            <p class="setup-p">
+              A refined ceremonial concept blending brushed gold architectural frameworks, organic ivory fluted plinths, and warm pixel backlighting. Perfect for intimate engagements, luxury receptions, and photo styling zones.
+            </p>
+
+            <div class="setup-specs-list">
+              <div class="setup-spec-box">
+                <span>Footprint Required</span>
+                <strong>12 ft (W) × 8 ft (D)</strong>
+              </div>
+              <div class="setup-spec-box">
+                <span>Setup &amp; Strike Time</span>
+                <strong>2.5 Hours Turnaround</strong>
+              </div>
+              <div class="setup-spec-box">
+                <span>Starting Package</span>
+                <strong>₹18,500 Base Setup</strong>
+              </div>
+              <div class="setup-spec-box">
+                <span>Logistics</span>
+                <strong>Full On-Site Installation</strong>
+              </div>
+            </div>
+
+            <div style="display: flex; gap: 1rem;">
+              <a href="#quote-calculator" class="btn-primary" onclick="state.selectedItems.push(PRODUCTS[2]); state.selectedItems.push(PRODUCTS[5]); updateQuoteSummary();">
+                Select Base Package
+              </a>
+              <a href="#contact" class="btn-outline">Enquire Custom Variant</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Quotation Calculator & Enquiry Booking -->
+    <section class="section-container" id="quote-calculator">
+      <div class="section-header">
+        <span class="section-eyebrow">Interactive Estimator</span>
+        <h2 class="section-title">Rental Quotation &amp; Booking</h2>
+        <p class="section-subtitle">
+          Calculate your itemized subtotal, refundable security deposit, and logistics costs in real-time. Submit directly to generate your booking enquiry reference.
+        </p>
+      </div>
+
+      <div class="booking-section">
+        <!-- Client Enquiry Form -->
+        <div class="enquiry-form-card" id="enquiry-form-container">
+          <h3 style="font-family: var(--font-display); font-size: 1.8rem; margin-bottom: 0.5rem; color: var(--warm-ivory);">
+            Booking Details
+          </h3>
+          <p style="font-size: 0.85rem; color: var(--neutral-grey); margin-bottom: 2rem;">
+            Provide your event date and venue details in Pune to lock inventory reservation.
+          </p>
+
+          <form id="enquiry-form">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="form-client-name">Full Name *</label>
+                <input type="text" id="form-client-name" class="form-control" required placeholder="e.g., Rohit Deshmukh">
+              </div>
+              <div class="form-group">
+                <label for="form-client-phone">Phone / WhatsApp *</label>
+                <input type="tel" id="form-client-phone" class="form-control" required placeholder="+91 98765 43210">
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="form-event-date">Event Date *</label>
+                <input type="date" id="form-event-date" class="form-control" required>
+              </div>
+              <div class="form-group">
+                <label for="form-rental-days">Rental Duration (Days)</label>
+                <input type="number" id="form-rental-days" class="form-control" min="1" max="14" value="1">
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="form-delivery-pref">Logistics Preference</label>
+                <select id="form-delivery-pref" class="form-control">
+                  <option value="DELIVERY">Venue Delivery (Pune Flat Rate - ₹750)</option>
+                  <option value="SETUP_ON_SITE">Full On-Site Crew Setup (Pune - ₹750 + Labour)</option>
+                  <option value="PICKUP">Studio Pickup (AUREON Pune - ₹0)</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="form-event-venue">Event Venue &amp; Area *</label>
+                <input type="text" id="form-event-venue" class="form-control" required placeholder="e.g., Koregaon Park, Baner, Kothrud">
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="form-notes">Special Instructions or Custom Decor Notes</label>
+              <textarea id="form-notes" class="form-control" rows="3" placeholder="Theme details, stage height, gate entry restrictions..."></textarea>
+            </div>
+
+            <button type="submit" class="btn-primary" style="width: 100%; padding: 1rem; margin-top: 1rem;">
+              Submit Booking Enquiry &amp; Reserve Inventory
+            </button>
+          </form>
+        </div>
+
+        <!-- Live Quotation Summary Card -->
+        <div class="quote-summary-card">
+          <div class="quote-summary-header">
+            <h3>Quotation Estimate</h3>
+            <p>Real-time itemized calculation</p>
+          </div>
+
+          <div id="empty-quote-notice" style="text-align: center; padding: 2rem 1rem; color: var(--neutral-grey);">
+            <p style="font-size: 0.88rem; margin-bottom: 0.5rem;">No items currently added to your quotation.</p>
+            <p style="font-size: 0.76rem; color: var(--champagne-gold);">Click "+ Add to Quote" on any item in the catalogue above.</p>
+          </div>
+
+          <div class="selected-items-list" id="selected-items-list"></div>
+
+          <div class="quote-breakdown">
+            <div class="calc-row">
+              <span>Rental Subtotal:</span>
+              <strong id="calc-subtotal">₹0</strong>
+            </div>
+            <div class="calc-row">
+              <span>Refundable Security Deposit:</span>
+              <strong id="calc-deposit">₹0</strong>
+            </div>
+            <div class="calc-row">
+              <span>Logistics &amp; Transport:</span>
+              <strong id="calc-delivery">₹0</strong>
+            </div>
+            <div class="calc-row">
+              <span>GST / Tax:</span>
+              <strong id="calc-tax">₹0</strong>
+            </div>
+            <div class="calc-row total-row">
+              <span>Estimated Payable:</span>
+              <strong id="calc-total">₹0</strong>
+            </div>
+          </div>
+
+          <div style="background: var(--obsidian-charcoal); padding: 0.85rem; border-radius: 2px; font-size: 0.74rem; color: var(--neutral-grey); border-left: 2px solid var(--champagne-gold);">
+            <strong>Deposit Policy:</strong> The security deposit is 100% refundable immediately upon equipment return and condition verification.
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Native Android App & Cloud Platform Integration -->
+    <section class="section-container" id="architecture" style="padding-top: 0;">
+      <div class="status-banner">
+        <div class="status-content">
+          <span style="font-family: var(--font-mono); font-size: 0.74rem; color: var(--champagne-gold); letter-spacing: 0.14em; text-transform: uppercase; display: block; margin-bottom: 0.35rem;">
+            AUREON Hybrid Architecture
+          </span>
+          <h3>Native Android Mobile Client &amp; Netlify Web Portal</h3>
+          <p>
+            The AUREON EVENTS repository contains both the native Android application (Jetpack Compose, Kotlin 2.4, Target SDK 37) built for warehouse barcode scanning, field staff operations, and offline inventory tracking, paired with this responsive web deployment on Netlify for client catalogue browsing, instant quotations, and booking enquiries.
+          </p>
+          <div class="status-pill-list">
+            <span class="status-pill">Netlify Edge Global CDN</span>
+            <span class="status-pill">Android Target SDK 37</span>
+            <span class="status-pill">Kotlin 2.4.21</span>
+            <span class="status-pill">Firebase Firestore Security Rules</span>
+            <span class="status-pill">Zero Build Dependencies</span>
+          </div>
+        </div>
+
+        <div class="status-actions">
+          <a href="#catalogue" class="btn-primary" style="text-align: center;">Explore Web Catalogue</a>
+          <a href="#quote-calculator" class="btn-outline" style="text-align: center;">Request Studio Booking</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer" id="contact">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <h4>AUREON EVENTS</h4>
+        <p>
+          Premium event rentals, architectural backdrop structures, cold spark special effects, and decor setup styling in Pune, Maharashtra.
+        </p>
+        <p style="margin-top: 1rem; font-family: var(--font-mono); font-size: 0.76rem; color: var(--champagne-gold-light);">
+          📍 Baner / Kothrud Atelier, Pune • 📞 +91 98765 43210
+        </p>
+      </div>
+
+      <div class="footer-col">
+        <h5>Inventory</h5>
+        <ul>
+          <li><a href="#catalogue">Special Effects Equipment</a></li>
+          <li><a href="#catalogue">Stage &amp; Lighting</a></li>
+          <li><a href="#catalogue">Neon Sign Boards</a></li>
+          <li><a href="#catalogue">Backdrops &amp; Frames</a></li>
+          <li><a href="#catalogue">Display Furniture</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h5>Studio Services</h5>
+        <ul>
+          <li><a href="#setups">Curated Concept Setups</a></li>
+          <li><a href="#quote-calculator">Instant Quote Calculator</a></li>
+          <li><a href="#quote-calculator">Venue Delivery Logistics</a></li>
+          <li><a href="#architecture">Operator Led FX Safety</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h5>Policies</h5>
+        <ul>
+          <li><a href="#quote-calculator">Security Deposit Terms</a></li>
+          <li><a href="#quote-calculator">Cancellation Policy</a></li>
+          <li><a href="#architecture">Fire Safety Protocols</a></li>
+          <li><a href="#contact">Contact Atelier</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <span>&copy; 2026 AUREON EVENTS. All rights reserved.</span>
+      <span>Engineered for Android &amp; Netlify Deployment</span>
+    </div>
+  </footer>
+
+  <!-- Product Detail Modal -->
+  <div class="modal-overlay" id="product-modal">
+    <div class="modal-content">
+      <button class="modal-close" id="modal-close-btn">&times;</button>
+      <div id="modal-body"></div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast-notice" id="toast-notice"></div>
+
+  <script src="/app.js"></script>
+</body>
+</html>
