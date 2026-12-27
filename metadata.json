@@ -1,0 +1,6 @@
+{
+  "name": "AUREON EVENTS",
+  "description": "Premium event rental, product catalogue, decoration setup booking and admin management platform for AUREON EVENTS, Pune.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
